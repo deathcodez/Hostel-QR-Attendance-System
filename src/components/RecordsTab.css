@@ -1,0 +1,148 @@
+/* ---------- RECORDS TAB STYLING ---------- */
+
+.tab.records {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  color: #f1f1f1;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Header */
+.tab.records h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #ffcd4d;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(255, 205, 77, 0.5);
+}
+
+/* Stats Section */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 18px;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+  cursor: default;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.card:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(255, 205, 77, 0.3);
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+th, td {
+  padding: 12px 10px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #e0e0e0;
+}
+
+th {
+  background: rgba(255, 205, 77, 0.2);
+  color: #ffcd4d;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+tr:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transition: 0.2s ease;
+}
+
+/* Delete Button */
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  background: #ff4d4d;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #ff6666;
+  transform: scale(1.05);
+}
+
+/* Table header */
+h3 {
+  color: #ffcd4d;
+  margin-bottom: 12px;
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+@media (max-width: 768px) {
+  .tab.records {
+    padding: 15px;
+  }
+
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  thead {
+    display: none;
+  }
+
+  tr {
+    background: rgba(255, 255, 255, 0.07);
+    margin-bottom: 12px;
+    border-radius: 10px;
+    padding: 10px;
+  }
+
+  td {
+    text-align: right;
+    position: relative;
+    padding-left: 50%;
+    font-size: 0.9rem;
+  }
+
+  td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 15px;
+    width: 45%;
+    white-space: nowrap;
+    text-align: left;
+    font-weight: 600;
+    color: #ffcd4d;
+  }
+}
